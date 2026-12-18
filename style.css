@@ -39,6 +39,7 @@ h1 { font-size: clamp(48px,5.1vw,68px); margin: 0 0 8px }
 .role { color: var(--muted); font-size: 18px; margin-bottom: 24px }
 .role span::before { content: " · " }
 p { color: var(--body); margin: 0 }
+p a { color: var(--link); text-decoration: underline; text-decoration-color: #b1c3d2; text-underline-offset: .18em }
 .bio p { font-size: 17px; line-height: 1.68; margin-top: 14px }
 strong { color: var(--ink); font-weight: 600 }
 .email { display: inline-block; margin-top: 20px; color: var(--link); font-weight: 500 }
